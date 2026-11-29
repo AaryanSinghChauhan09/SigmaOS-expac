@@ -1,0 +1,5 @@
+# SigmaOS expac ignores
+*.swp
+*.swo
+*~
+.DS_Store
