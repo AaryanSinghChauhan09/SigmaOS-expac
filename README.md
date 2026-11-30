@@ -19,34 +19,8 @@ Package query tool for SigmaOS, inspired by Arch Linux `expac`.
 ./tools-sigmaos.sh install
 ```
 
-## Usage
+## Commands
 
-```bash
-# List all installed packages with versions
-sigmaos-expac '%n %v' --installed
+`sigmaos-expac` — Package query tool.
 
-# Query repository packages
-sigmaos-expac '%n %v %d' --repo core
-
-# Custom format with dependencies
-sigmaos-expac '%n\t%v\t%l' --installed
-```
-
-## Format Specifiers
-
-| Specifier | Description |
-|-----------|-------------|
-| `%n` | Package name |
-| `%v` | Package version |
-| `%r` | Package release |
-| `%d` | Description |
-| `%l` | License |
-| `%a` | Architecture |
-| `%D` | Dependencies |
-| `%o` | Origin repo |
-
-## See Also
-
-- [SigmaOS-pacman](https://github.com/AaryanSinghChauhan09/SigmaOS-pacman) - Pacman wrapper
-- [SigmaOS-pkg-solver](https://github.com/AaryanSinghChauhan09/SigmaOS-pkg-solver) - Package solver
-- [SigmaOS-pkgfile](https://github.com/AaryanSinghChauhan09/SigmaOS-pkgfile) - File-to-package lookup
+- `query/format/list`
