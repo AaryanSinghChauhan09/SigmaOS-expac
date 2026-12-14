@@ -10,14 +10,14 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Description:** Package query tool for SigmaOS. Extracts information from package databases using custom format strings. Inspired by Arch Linux expac.
 - **Implementation:** Shell tool(s): sigmaos-expac
 - **Language:** shell · **Maturity:** Stable
-- **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: add STATUS.md with status, connections, AI rules, and roadmap (2026-12-08)
+- **Tests:** `tests/` present · **CI workflows:** 1
+- **Last commit:** test: add smoke tests (syntax, help output, unknown-command rejection) (2026-12-14)
 - **Working tree:** clean
 
 ## Connection status
 
 - **Origin:** https://github.com/AaryanSinghChauhan09/SigmaOS-expac.git
-- **Unpushed commits:** 0
+- **Unpushed commits:** 1
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** package_manager
