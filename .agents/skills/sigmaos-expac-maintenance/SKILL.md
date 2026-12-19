@@ -1,6 +1,6 @@
 ---
 name: sigmaos-expac-maintenance
-description: Maintain SigmaOS-expac (sigmaos): Package query tool for SigmaOS. Extracts information from package databases using custom format strings. Inspired by Arch Linux expac.
+description: "Maintain SigmaOS-expac (sigmaos): Package query tool for SigmaOS. Extracts information from package databases using custom format strings. Inspired by Arch Linux expac."
 ---
 
 # SigmaOS-expac Maintenance & Parity Skill
