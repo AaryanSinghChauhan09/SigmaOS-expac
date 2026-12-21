@@ -1,6 +1,6 @@
 # SigmaOS-expac Component Wiki
 
-Package query tool for SigmaOS. Extracts information from package databases using custom format strings. Inspired by Arch Linux expac.
+Package query tool for SigmaOS. Extracts information from package databases using custom format strings. Inspired by Arch Linux expac
 
 ## Overview
 
