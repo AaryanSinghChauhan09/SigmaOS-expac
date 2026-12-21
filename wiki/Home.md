@@ -4,7 +4,7 @@ Package query tool for SigmaOS. Extracts information from package databases usin
 
 ## Overview
 
-`SigmaOS-expac` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-expac` — Package query tool for SigmaOS. Extracts information from package databases using custom format strings. Inspired by Arch Linux expac. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
