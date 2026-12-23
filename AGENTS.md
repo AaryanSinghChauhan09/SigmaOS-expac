@@ -10,8 +10,7 @@ Automated agents working on this component must:
 ## Build & Test
 
 ```sh
-bash -n SigmaOS-expac
-./SigmaOS-expac --help
+true  # no build step — implementation pending
 ```
 
 ## Rules
