@@ -1,6 +1,6 @@
 ---
 name: sigmaos-debian-mint-parity
-description: Debian trixie and Linux Mint parity rules for SigmaOS-expac (sigmaos, Rust).
+description: Debian trixie and Linux Mint parity rules for SigmaOS-expac (sigmaos, Shell).
 ---
 
 # SigmaOS-expac — Debian & Linux Mint Parity Skill
